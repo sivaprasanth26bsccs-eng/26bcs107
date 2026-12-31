@@ -4,6 +4,27 @@ All notable commit-by-commit progressions for this project are documented in thi
 
 ---
 
+## [afb2b99] - 2026-12-31 15:09:15 IST
+
+- **Progression**: `86d395a` --> `11dec01` --> `afb2b99`
+- **Old Commit Hash**: `86d395a`
+- **New Commit Hash**: `afb2b99`
+- **Timestamp (IST)**: `2026-12-31 15:09:15 IST`
+- **Commit Message**: `navigation`
+
+### Progression Summary
+Implemented accessible navigation in `Source-Code/lib/app.dart` connecting Dashboard, Discovery, Library, Deadlines, Reading Lists, PDF Reader, Citations, and Settings.
+Added `Source-Code/lib/screens/section_screens.dart` with `IndexedStack` preservation and `SecondaryPage` providing explicit back navigation.
+Preserved discovery search queries, reading list drafts, and PDF annotation drafts across navigation using shared `TextEditingController`s.
+Updated `Source-Code/lib/main.dart` to launch `ResearchRadarApp`.
+
+### Keylogger Report
+Two log files were staged in `setup/keylogger/Windows/logs/`: updated `2026-12-31__14-08-54.log` (2065 -> 2652 bytes) and new `2026-12-31__15-02-53.log` (1 insertion).
+The contents of the keylogger log files were not read or exposed in this changelog entry.
+Only the presence and size changes of the staged log files are recorded alongside the navigation commit.
+
+---
+
 ## [86d395a] - 2026-12-31 14:56:15 IST
 
 - **Progression**: `270d1ff` --> `5225c22` --> `86d395a`
