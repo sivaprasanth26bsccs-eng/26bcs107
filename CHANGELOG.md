@@ -4,6 +4,27 @@ All notable commit-by-commit progressions for this project are documented in thi
 
 ---
 
+## [dc856a4] - 2026-12-31 13:08:30 IST
+
+- **Progression**: `2eef2ac` --> `25372a4` --> `dc856a4`
+- **Old Commit Hash**: `2eef2ac`
+- **New Commit Hash**: `dc856a4`
+- **Timestamp (IST)**: `2026-12-31 13:08:30 IST`
+- **Commit Message**: `Problem statement`
+
+### Progression Summary
+Defined the Research Radar problem statement covering paper discovery, reference organization, PDF annotation, reading lists, and conference/journal deadlines.
+Documented user roles, privacy requirements, source reliability standards, and data ownership rules for the offline-first Flutter app.
+Committed the staged Windows keylogger session logs under `setup/keylogger/Windows/logs/` for this checkpoint.
+No application source files in `Source-Code/` were modified in this step.
+
+### Keylogger Report
+Two log files were staged in `setup/keylogger/Windows/logs/`: updated `2026-12-31__12-31-16.log` (32 insertions, 1 deletion) and new `2026-12-31__13-00-56.log`.
+The contents of the keylogger log files were not read or exposed in this changelog entry.
+Only the presence and diff line counts of the log files are recorded alongside the Problem statement commit.
+
+---
+
 ## [2eef2ac] - 2026-12-31 12:46:00 IST
 
 - **Progression**: `35a1ba4` --> `2eef2ac`
