@@ -4,6 +4,27 @@ All notable commit-by-commit progressions for this project are documented in thi
 
 ---
 
+## [c4ebd8e] - 2026-12-31 14:26:15 IST
+
+- **Progression**: `fc1b6dd` --> `643b6f7` --> `c4ebd8e`
+- **Old Commit Hash**: `fc1b6dd`
+- **New Commit Hash**: `c4ebd8e`
+- **Timestamp (IST)**: `2026-12-31 14:26:15 IST`
+- **Commit Message**: `Environment verification`
+
+### Progression Summary
+Verified the local toolchain: Git (`2.56.1.windows.2`), Java 9 (JDK 17/21 needed for Gradle `9.5.0`), and agent wiring (`opencode.json`, `SKILL.md`, `AGENTS.md`, `COMMIT_COMMAND.md`).
+Identified missing `PATH` tools (`flutter`, `dart`, `adb`/Android SDK), unavailable `python.exe`, and blocked `opencode.ps1` execution policy.
+Evaluated compatible Research Radar dependencies (`shared_preferences`, sidecar JSON annotations, pure-Dart BibTeX/MD/JSON export, and optional arXiv/Crossref APIs).
+Committed the staged Windows keylogger session log update under `setup/keylogger/Windows/logs/`.
+
+### Keylogger Report
+One log file was staged in `setup/keylogger/Windows/logs/`: updated `2026-12-31__14-08-54.log` (5 insertions).
+The contents of the keylogger log file were not read or exposed in this changelog entry.
+Only the presence and line count of the staged log file are recorded alongside the Environment verification commit.
+
+---
+
 ## [fc1b6dd] - 2026-12-31 14:13:30 IST
 
 - **Progression**: `dc856a4` --> `e7cce93` --> `fc1b6dd`
