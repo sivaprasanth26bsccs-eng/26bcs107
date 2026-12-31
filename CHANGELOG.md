@@ -4,6 +4,27 @@ All notable commit-by-commit progressions for this project are documented in thi
 
 ---
 
+## [270d1ff] - 2026-12-31 14:50:15 IST
+
+- **Progression**: `9c06e75` --> `1a6961d` --> `270d1ff`
+- **Old Commit Hash**: `9c06e75`
+- **New Commit Hash**: `270d1ff`
+- **Timestamp (IST)**: `2026-12-31 14:50:15 IST`
+- **Commit Message**: `design system`
+
+### Progression Summary
+Added the Material 3 light and dark design system in `Source-Code/lib/theme/app_theme.dart` with accessible contrast, typography hierarchy, and 48dp minimum touch targets.
+Added `ResponsiveNavScaffold` in `Source-Code/lib/widgets/responsive_nav_scaffold.dart` with `NavigationBar` for phones, `NavigationRail` for tablets, and `Semantics` labels.
+Committed the Research Radar domain models (`models/`), interchangeable academic adapters (`repositories/`), services (`services/`), and centralized state (`state/radar_state.dart`).
+Total staged change: 20 files changed, 1121 insertions, 21 deletions.
+
+### Keylogger Report
+One log file was staged in `setup/keylogger/Windows/logs/`: updated `2026-12-31__14-08-54.log` (1149 -> 2043 bytes).
+The contents of the keylogger log file were not read or exposed in this changelog entry.
+Only the presence and byte-size change of the staged log file are recorded alongside the design system commit.
+
+---
+
 ## [9c06e75] - 2026-12-31 14:38:00 IST
 
 - **Progression**: `c4ebd8e` --> `886eb73` --> `9c06e75`
