@@ -4,6 +4,27 @@ All notable commit-by-commit progressions for this project are documented in thi
 
 ---
 
+## [9c06e75] - 2026-12-31 14:38:00 IST
+
+- **Progression**: `c4ebd8e` --> `886eb73` --> `9c06e75`
+- **Old Commit Hash**: `c4ebd8e`
+- **New Commit Hash**: `9c06e75`
+- **Timestamp (IST)**: `2026-12-31 14:38:00 IST`
+- **Commit Message**: `project architecture`
+
+### Progression Summary
+Scaffolded the separated Research Radar architecture under `Source-Code/lib/` (`models/`, `repositories/`, `services/`, and `state/`).
+Defined domain models for papers, authors, topics, citations, reading lists, PDF annotations, venue deadlines, reminders, and `AsyncState<T>`.
+Implemented interchangeable `LocalSampleAcademicAdapter` and `LiveAcademicAdapter` behind `AcademicDataSource` and `ResearchRepository`.
+Only the already-staged keylogger log update was committed; the new Dart files remain untracked until staged by the user.
+
+### Keylogger Report
+One log file was staged in `setup/keylogger/Windows/logs/`: updated `2026-12-31__14-08-54.log` (1 insertion).
+The contents of the keylogger log file were not read or exposed in this changelog entry.
+Only the presence and line count of the staged log file are recorded alongside the project architecture commit.
+
+---
+
 ## [c4ebd8e] - 2026-12-31 14:26:15 IST
 
 - **Progression**: `fc1b6dd` --> `643b6f7` --> `c4ebd8e`
