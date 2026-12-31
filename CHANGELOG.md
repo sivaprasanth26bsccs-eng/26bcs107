@@ -4,6 +4,27 @@ All notable commit-by-commit progressions for this project are documented in thi
 
 ---
 
+## [fc1b6dd] - 2026-12-31 14:13:30 IST
+
+- **Progression**: `dc856a4` --> `e7cce93` --> `fc1b6dd`
+- **Old Commit Hash**: `dc856a4`
+- **New Commit Hash**: `fc1b6dd`
+- **Timestamp (IST)**: `2026-12-31 14:13:30 IST`
+- **Commit Message**: `Implementation plan.`
+
+### Progression Summary
+Added `IMPLEMENTATION_PLAN.md` at the repository root defining the Research Radar Flutter and Dart architecture.
+Documented 4 bottom navigation screens, offline-first data models, Material 3 light/dark theme, and the `Source-Code/lib/` folder layout.
+Outlined six milestones (M1–M6) with clear acceptance criteria covering paper discovery, topic following, citations, PDF annotations, reading progress, deadlines, and export.
+Preserved the official Common-Template structure without modifying application source code yet.
+
+### Keylogger Report
+Two log files were staged in `setup/keylogger/Windows/logs/`: updated `2026-12-31__13-00-56.log` (773 bytes) and new `2026-12-31__14-08-54.log`.
+The contents of the keylogger log files were not read or exposed in this changelog entry.
+Only the presence and size changes of the log files are recorded alongside the Implementation plan commit.
+
+---
+
 ## [dc856a4] - 2026-12-31 13:08:30 IST
 
 - **Progression**: `2eef2ac` --> `25372a4` --> `dc856a4`
