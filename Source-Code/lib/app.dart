@@ -3,6 +3,7 @@ import 'package:flutter/material.dart';
 import 'repositories/local_sample_academic_adapter.dart';
 import 'repositories/research_repository.dart';
 import 'screens/dashboard_screen.dart';
+import 'screens/discovery_screen.dart' as discovery;
 import 'screens/section_screens.dart';
 import 'state/radar_state.dart';
 import 'theme/app_theme.dart';
@@ -168,7 +169,7 @@ class _ResearchRadarAppState extends State<ResearchRadarApp> {
             index: _currentIndex,
             children: [
               DashboardScreen(state: _state),
-              DiscoveryScreen(
+              discovery.DiscoveryScreen(
                 state: _state,
                 searchController: _discoverySearchController,
               ),
