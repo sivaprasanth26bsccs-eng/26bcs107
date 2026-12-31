@@ -4,6 +4,27 @@ All notable commit-by-commit progressions for this project are documented in thi
 
 ---
 
+## [096a0ba] - 2026-12-31 15:28:15 IST
+
+- **Progression**: `afb2b99` --> `a0816df` --> `096a0ba`
+- **Old Commit Hash**: `afb2b99`
+- **New Commit Hash**: `096a0ba`
+- **Timestamp (IST)**: `2026-12-31 15:28:15 IST`
+- **Commit Message**: `discovery interface`
+
+### Progression Summary
+Added the dedicated paper search and topic-following interface in `Source-Code/lib/screens/discovery_screen.dart`.
+Implemented keyword search with clear button, interactive topic chips, a `TopicFollowingScreen`, provenance/followed-only filters, and sorting (`Newest`, `Oldest`, `Title A–Z`).
+Displayed title, authors, abstract preview, year, venue, and source badges without implying unavailable metadata.
+Wired the new discovery screen into `Source-Code/lib/app.dart`.
+
+### Keylogger Report
+One log file was staged in `setup/keylogger/Windows/logs/`: updated `2026-12-31__15-02-53.log` (16 insertions).
+The contents of the keylogger log file were not read or exposed in this changelog entry.
+Only the presence and line count of the staged log file are recorded alongside the discovery interface commit.
+
+---
+
 ## [afb2b99] - 2026-12-31 15:09:15 IST
 
 - **Progression**: `86d395a` --> `11dec01` --> `afb2b99`
