@@ -4,6 +4,27 @@ All notable commit-by-commit progressions for this project are documented in thi
 
 ---
 
+## [86d395a] - 2026-12-31 14:56:15 IST
+
+- **Progression**: `270d1ff` --> `5225c22` --> `86d395a`
+- **Old Commit Hash**: `270d1ff`
+- **New Commit Hash**: `86d395a`
+- **Timestamp (IST)**: `2026-12-31 14:56:15 IST`
+- **Commit Message**: `research dashboard`
+
+### Progression Summary
+Implemented the Research Radar dashboard in `Source-Code/lib/screens/dashboard_screen.dart` connected to `RadarState`.
+Displayed followed topics, recently discovered papers, saved references, reading progress indicators, and upcoming venue deadlines.
+Added clear status badges distinguishing `NEW`, `SAVED`, `READ`, and `OVERDUE` items along with accessible `Semantics` labels.
+Included dedicated loading and empty state cards across all dashboard sections.
+
+### Keylogger Report
+One log file was staged in `setup/keylogger/Windows/logs/`: updated `2026-12-31__14-08-54.log` (2043 -> 2065 bytes).
+The contents of the keylogger log file were not read or exposed in this changelog entry.
+Only the presence and byte-size change of the staged log file are recorded alongside the research dashboard commit.
+
+---
+
 ## [270d1ff] - 2026-12-31 14:50:15 IST
 
 - **Progression**: `9c06e75` --> `1a6961d` --> `270d1ff`
